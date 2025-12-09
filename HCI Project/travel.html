@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VSTravel | Travel Now</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  
+  <header>
+    <div class="container nav-container">
+      <h1 class="logo">VSTravel</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destination.html">Destination</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="travel.html" class="active">Travel Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  
+  <section class="hero small-hero">
+    <div class="hero-overlay">
+      <h2>Book Your Next Journey</h2>
+    </div>
+  </section>
+
+  
+<section class="section">
+  <h3 class="section-title">Why Choose VSTravel?</h3>
+  <div class="values-grid">
+    <div class="value-card">
+      <img src="assets/icons/booking.png" alt="Easy Booking">
+      <h4>Easy Booking</h4>
+      <p>Quick and hassle-free travel reservations.</p>
+    </div>
+    <div class="value-card">
+      <img src="assets/icons/flexible.png" alt="Flexible Packages">
+      <h4>Flexible Packages</h4>
+      <p>Choose packages that fit your schedule and budget.</p>
+    </div>
+    <div class="value-card">
+      <img src="assets/icons/support.png" alt="24/7 Support">
+      <h4>24/7 Support</h4>
+      <p>Get help anytime you need during your trip.</p>
+    </div>
+    <div class="value-card">
+      <img src="assets/icons/pricing.png" alt="Best Pricing">
+      <h4>Best Pricing</h4>
+      <p>Enjoy the best deals and affordable options.</p>
+    </div>
+    <div class="value-card">
+      <img src="assets/icons/hidden-gems.png" alt="Hidden Gems">
+      <h4>Hidden Gems</h4>
+      <p>Discover destinations most tourists miss.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <h3 class="section-title">Travel Booking Form</h3>
+  <div class="form-card">
+    <form id="travelForm" class="travel-form">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="phone">Phone Number:</label>
+      <input type="number" id="phone" name="phone" required />
+
+      <label for="participants">Total Participants:</label>
+      <input type="number" id="participants" name="participants" required />
+
+      <label for="departure">Departure Date:</label>
+      <input type="date" id="departure" name="departure" required />
+
+      <label for="return">Return Date:</label>
+      <input type="date" id="return" name="return" required />
+
+      <button type="submit" class="btn">Submit Booking</button>
+    </form>
+    <div id="formMessage" class="form-message"></div>
+  </div>
+</section>
+
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+<footer>
+  <div class="container footer-container">
+    <div class="footer-left">
+      <h2 class="footer-logo">vstravel</h2>
+      <p>
+  Contact : 
+  <a href="mailto:info@vstravel.com">Info@vstravel.com</a> | 
+  <a href="tel:+6281234567890">+62 812 3456 7890</a>
+</p>
+
+    </div>
+    <div class="footer-center">
+      <a href="#"><img src="assets/icons/instagram.png" alt="Instagram" class="social-icon" /></a>
+      <a href="#"><img src="assets/icons/facebook.png" alt="Facebook" class="social-icon" /></a>
+      <a href="#"><img src="assets/icons/policy.png" alt="Policy" class="social-icon" /></a>
+    </div>
+    <div class="footer-right">
+      <p>&copy; 2025 VSTravel. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
